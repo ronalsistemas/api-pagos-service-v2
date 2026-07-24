@@ -1,5 +1,6 @@
 package com.rcasani.infraestructure.entity;
 
+import jakarta.persistence.*;
 import lombok.Data;
 
 import java.math.BigDecimal;
